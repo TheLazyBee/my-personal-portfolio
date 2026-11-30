@@ -38,7 +38,7 @@ export default function MainHeader() {
                   href="/projects"
                   className="group hover:text-old-gold-400 relative px-4 py-2 text-gray-200 transition-all duration-300"
                >
-                  View My Work
+                  Projects
                   <span className="bg-old-gold-400 absolute bottom-0 left-0 h-0.5 w-0 transition-all duration-300 group-hover:w-full" />
                </Link>
 
@@ -81,7 +81,7 @@ export default function MainHeader() {
                   className="block py-3"
                   onClick={() => setIsMenuOpen(false)}
                >
-                  View My Work
+                  Projects
                </Link>
 
                <Link

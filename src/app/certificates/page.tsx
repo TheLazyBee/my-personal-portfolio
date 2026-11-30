@@ -10,7 +10,7 @@ export default function CertificatePage() {
                <h1 className="mb-4 text-5xl font-bold text-white">
                   Certificates
                </h1>
-               <div className="mx-auto mb-4 h-1 w-24 bg-purple-600"></div>
+               <div className="mx-auto mb-4 h-1 w-40 bg-purple-600 md:w-64"></div>
                <p className="text-lg text-gray-400">
                   Professional certifications and completed courses
                </p>
