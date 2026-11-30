@@ -11,6 +11,7 @@ export default function ContactPage() {
                <h1 className="text-4xl font-light text-white md:text-5xl">
                   Contact Me
                </h1>
+               <div className="mx-auto h-1 w-40 bg-purple-600 md:w-64"></div>
                <p className="mx-auto max-w-md text-lg text-gray-400">
                   Interested in working together? Feel free to reach out through
                   any of these channels.

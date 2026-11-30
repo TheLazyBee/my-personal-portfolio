@@ -3,19 +3,19 @@ export const CERTIFICATES = [
       id: 1,
       title: "React - The Complete Guide 2025",
       imageUrl: "/certificates/react-udemy.jpg",
-      issuer: "Udmey",
+      issuer: "Udemy",
       issuerUrl: "https://www.udemy.com/",
 
-      issueDate: "July 2025",
+      // issueDate: "July 2025",
    },
    {
       id: 2,
       title: "Next.js 15 - The Complete Guide",
       imageUrl: "/certificates/nextjs-udemy.jpg",
-      issuer: "Udmey",
+      issuer: "Udemy",
       issuerUrl: "https://www.udemy.com/",
 
-      issueDate: "September 2025",
+      // issueDate: "September 2025",
    },
    {
       id: 3,
@@ -24,7 +24,7 @@ export const CERTIFICATES = [
       issuer: "Frontend Masters",
       issuerUrl: "https://frontendmasters.com/",
 
-      issueDate: "August 2025",
+      // issueDate: "August 2025",
    },
    {
       id: 4,
@@ -33,7 +33,7 @@ export const CERTIFICATES = [
       issuer: "Frontend Masters",
       issuerUrl: "https://frontendmasters.com/",
 
-      issueDate: "August 2025",
+      // issueDate: "August 2025",
    },
    {
       id: 5,
@@ -42,7 +42,7 @@ export const CERTIFICATES = [
       issuer: "Frontend Masters",
       issuerUrl: "https://frontendmasters.com/",
 
-      issueDate: "September 2025",
+      // issueDate: "September 2025",
    },
    {
       id: 6,
@@ -51,7 +51,7 @@ export const CERTIFICATES = [
       issuer: "Coursera",
       issuerUrl: "https://www.coursera.org/",
 
-      issueDate: "October 2021",
+      // issueDate: "October 2021",
    },
    {
       id: 7,
@@ -60,7 +60,7 @@ export const CERTIFICATES = [
       issuer: "Frontend Masters",
       issuerUrl: "https://frontendmasters.com/",
 
-      issueDate: "July 2025",
+      // issueDate: "July 2025",
    },
    {
       id: 8,
@@ -69,7 +69,7 @@ export const CERTIFICATES = [
       issuer: "Frontend Masters",
       issuerUrl: "https://frontendmasters.com/",
 
-      issueDate: "October 2025",
+      // issueDate: "October 2025",
    },
    {
       id: 9,
@@ -78,6 +78,6 @@ export const CERTIFICATES = [
       issuer: "Frontend Masters",
       issuerUrl: "https://frontendmasters.com/",
 
-      issueDate: "November 2025",
+      // issueDate: "November 2025",
    },
 ];
