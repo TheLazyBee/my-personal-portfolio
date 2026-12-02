@@ -1,6 +1,6 @@
 # Personal Portfolio
 
-A personal portfolio showcasing Vahab Afsharian's frontend work, skills, and Certificates.
+A personal portfolio showcasing Vahab Afsharian's software development work, skills, and Certificates.
 
 ## Language
 
