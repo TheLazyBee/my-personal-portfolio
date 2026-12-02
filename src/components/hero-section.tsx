@@ -10,16 +10,17 @@ export default function HeroSection() {
             <div className="space-y-6">
                <div className="space-y-2">
                   <h1 className="text-4xl font-light text-white md:text-5xl">
-                     Vahab Afsharian
+                     Vibo{" "}
+                     <p className="inline text-gray-300">(Vahab Afsharian)</p>
                   </h1>
                   <p className="text-lg tracking-widest text-purple-600">
-                     Software Developer | Angular • React • Next.js • TypeScript
+                     Full-stack Developer | React • Next.js • TypeScript
                   </p>
                </div>
 
                <p className="max-w-md text-lg text-gray-300">
-                  I build frontend applications and explore how AI can help us
-                  build them better.
+                  I build responsive, high-performance applications with clean
+                  code and modern technologies.
                </p>
 
                {/* Buttons */}

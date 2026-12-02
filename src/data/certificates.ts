@@ -46,7 +46,7 @@ export const CERTIFICATES = [
    },
    {
       id: 6,
-      title: "HTML5",
+      title: " HTML5",
       imageUrl: "/certificates/html-coursera.jpg",
       issuer: "Coursera",
       issuerUrl: "https://www.coursera.org/",
@@ -79,68 +79,5 @@ export const CERTIFICATES = [
       issuerUrl: "https://frontendmasters.com/",
 
       // issueDate: "November 2025",
-   },
-   {
-      id: 10,
-      title: "Cloud CI/CD with GitHub Actions",
-      imageUrl: "/certificates/github-actions.jpg",
-      issuer: "Master.dev",
-      issuerUrl: "https://master.dev",
-
-      // issueDate: "2026",
-   },
-   {
-      id: 11,
-      title: "Complete Intro to Containers, v2",
-      imageUrl: "/certificates/complete-intro-containers.jpg",
-      issuer: "Master.dev",
-      issuerUrl: "https://master.dev",
-
-      // issueDate: "2026",
-   },
-   {
-      id: 12,
-      title: "Complete Intro to Linux and the Command-Line",
-      imageUrl: "/certificates/complete-intro-linux-command-line.jpg",
-      issuer: "Master.dev",
-      issuerUrl: "https://master.dev",
-
-      // issueDate: "2026",
-   },
-   {
-      id: 13,
-      title: "Cursor & Claude Code: Professional AI Setup",
-      imageUrl: "/certificates/cursor-claude-code-pro-ai-setup.jpg",
-      issuer: "Master.dev",
-      issuerUrl: "https://master.dev",
-
-      // issueDate: "2026",
-   },
-   {
-      id: 14,
-      title: "Complete Intro to MCP",
-      imageUrl: "/certificates/complete-intro-mcp.jpg",
-      issuer: "Master.dev",
-      issuerUrl: "https://master.dev",
-
-      // issueDate: "2026",
-   },
-   {
-      id: 15,
-      title: "Intermediate Angular: Signals & Dependency Injection",
-      imageUrl: "/certificates/intermediate-angular-signals-di.jpg",
-      issuer: "Master.dev",
-      issuerUrl: "https://master.dev",
-
-      // issueDate: "2026",
-   },
-   {
-      id: 16,
-      title: "Angular Fundamentals",
-      imageUrl: "/certificates/angular-fundamentals.jpg",
-      issuer: "Master.dev",
-      issuerUrl: "https://master.dev",
-
-      // issueDate: "2026",
    },
 ];

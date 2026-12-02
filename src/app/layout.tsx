@@ -11,24 +11,14 @@ const roboto = Roboto({
 });
 
 export const metadata: Metadata = {
-   title: "Vahab Afsharian - Software Developer",
+   title: "Vahab Afsharian - Frontend Developer",
    description:
-      "Personal portfolio showcasing my projects, skills and experience as a software developer",
-   keywords: [
-      "software",
-      "developer",
-      "frontend",
-      "react",
-      "angular",
-      "nextjs",
-      "typescript",
-      "portfolio",
-   ],
+      "Personal portfolio showcasing my projects and skills as a frontend developer",
+   keywords: ["frontend", "developer", "react", "nextjs", "portfolio"],
    authors: [{ name: "Vahab Afsharian" }],
    openGraph: {
-      title: "Vahab Afsharian - Software Developer",
-      description:
-         "Personal portfolio showcasing my projects, skills and experience as a software developer",
+      title: "Vahab Afsharian - Frontend Developer",
+      description: "Personal portfolio showcasing my projects and skills",
       type: "website",
    },
    icons: [
