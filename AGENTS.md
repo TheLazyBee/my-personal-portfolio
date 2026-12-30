@@ -4,6 +4,10 @@
 
 Issues live in this repo's GitHub Issues (`TheLazyBee/my-personal-portfolio`), managed with the `gh` CLI. See `docs/agents/issue-tracker.md`.
 
+### GitHub workflow
+
+When filing a feature or fix, naming its branch or commits, or opening its PR, follow [the GitHub workflow](docs/agents/github-workflow.md).
+
 ### Triage labels
 
 Five canonical roles mapped 1:1 to `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. See `docs/agents/triage-labels.md`.
